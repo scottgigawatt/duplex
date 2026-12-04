@@ -61,6 +61,8 @@ troubleshooting. Use GitHub callouts when they improve scanning.
 
 ## Code Comment Style
 
+Preserve the file header, explanatory comments, section order, and spacing when editing configuration. In `.editorconfig`, place a plain-English purpose comment immediately above `root = true` and each settings block. Frame it with a bare `#` line above and below, and leave one blank line between blocks. Group matching settings when the comment explains every file type or exception it covers. When consolidating sections, retain the reasons documented in the original comments and compare the result with the pre-change file.
+
 Code and configuration comments use concise plain English, never the public
 theme. Comments should explain intent, constraints, safety boundaries, and
 non-obvious behavior instead of narrating obvious assignments.
