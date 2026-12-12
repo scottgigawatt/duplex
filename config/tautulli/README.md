@@ -1,5 +1,8 @@
 # Tautulli's Ratings Department 📊🍿
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [current `tautulli` configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/tautulli/config/README.md).
+
 This directory is mounted at `/config` for Tautulli's database, settings,
 backups, and logs. In other words, this is where the show about watching shows
 keeps its extremely serious paperwork.

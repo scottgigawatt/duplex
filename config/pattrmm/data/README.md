@@ -1,5 +1,8 @@
 # PATTRMM Runtime Data 🎞️
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [current `pattrmm` configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/pattrmm/config/README.md).
+
 PATTRMM mounts this directory at `/data` for generated history, logs, and cache.
 The repository keeps this README as the seat marker; runtime files remain
 ignored.

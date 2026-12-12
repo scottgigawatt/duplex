@@ -1,5 +1,8 @@
 # PATTRMM's Scheduling Department 📅🎬
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [current `pattrmm` configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/pattrmm/config/README.md).
+
 PATTRMM creates Returning Soon, In-History, and other metadata for Kometa. This
 directory supplies its writable `/data` and `/preferences` mounts, while the
 Kometa submodule is mounted at `/config` for generated metadata.

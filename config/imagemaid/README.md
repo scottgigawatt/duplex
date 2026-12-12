@@ -1,5 +1,8 @@
 # ImageMaid's Digital Broom Closet 🧼🎬
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [current `imagemaid` configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/imagemaid/config/README.md).
+
 This directory is mounted at `/config` inside ImageMaid. It holds the private
 application `.env`, logs, and maintenance state while ImageMaid cleans Plex's
 image cache with the intensity of a production assistant who just found glitter

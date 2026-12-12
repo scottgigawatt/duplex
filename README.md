@@ -29,16 +29,9 @@
 # Duplex 📺🚀
 
 > [!IMPORTANT]
-> **This standalone repository is deprecated.**
-> [Plundarr](https://github.com/scottgigawatt/plundarr#readme) is the maintained
-> successor, where Maraudarr generates the equivalent Plex-adjacent deployment
-> as the `duplex` preset. Use Plundarr for new deployments, migrations,
-> dependency updates, and future releases.
+> **This standalone repository is deprecated.** Follow the [Plundarr setup guide](https://github.com/scottgigawatt/plundarr/blob/main/docs/setup.md#generate-a-deployment) and select the `duplex` preset in Maraudarr.
 >
-> Existing deployments can keep rolling, but migrate when practical. After this
-> notice lands, a final archival release will be cut from `main`; no further
-> feature or dependency updates are planned here. The end credits are rolling;
-> future seasons air from Plundarr. 📺
+> See the [Duplex configuration guide](https://github.com/scottgigawatt/plundarr/blob/main/docs/customize.md#configure-duplex-services) for configuration details and the [preset examples](https://github.com/scottgigawatt/plundarr/tree/main/examples/presets/duplex) for the generated Compose and environment references.
 
 Duplex is the backstage crew for a Plex production that has somehow survived
 multiple seasons, three recasts, and one database nobody remembers approving.

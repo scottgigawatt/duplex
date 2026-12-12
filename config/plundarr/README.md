@@ -1,5 +1,8 @@
 # The Plundarr Crossover Event 🏴‍☠️📺
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [Duplex configuration guide](https://github.com/scottgigawatt/plundarr/blob/main/docs/customize.md#configure-duplex-services).
+
 Duplex keeps Plex's supporting cast on schedule. **Plundarr** kicks open the
 studio door, commandeers the craft-services table, and deploys the larger media
 automation armada.

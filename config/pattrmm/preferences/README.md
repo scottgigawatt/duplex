@@ -1,5 +1,8 @@
 # PATTRMM Preferences: Notes from Standards & Practices 📋
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [current `pattrmm` configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/pattrmm/config/README.md).
+
 PATTRMM mounts this directory at `/preferences`. The checked-in
 [`settings.yml`](settings.yml) configures libraries, metadata output, overlay
 placement, date formatting, and optional status overlays.

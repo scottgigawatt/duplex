@@ -1,5 +1,8 @@
 # Watchtower: One Update, No Sequel 🛠️🎬
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [current `watchtower` configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/watchtower/config/README.md).
+
 This chart runs the maintained `nickfedor/watchtower` fork exactly once, updates
 eligible containers, and exits. It only considers containers labeled
 `com.centurylinklabs.watchtower.enable=true`.

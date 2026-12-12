@@ -1,5 +1,8 @@
 # Notifiarr's Production Pager 🔔📺
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [current `notifiarr` configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/notifiarr/config/README.md).
+
 This directory is mounted at `/config` inside Notifiarr. On first run, the
 container can generate `notifiarr.conf`, which can contain API keys, application
 credentials, private hosts, and other material that should never audition for a
