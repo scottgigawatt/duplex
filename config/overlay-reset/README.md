@@ -1,5 +1,8 @@
 # Kometa Overlay Reset: The Eraser Cut 🧹💣
 
+> [!IMPORTANT]
+> **The standalone Duplex repository is deprecated.** Use the `duplex` preset in Plundarr and see the [current `overlay-reset` configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/overlay-reset/config/README.md).
+
 Overlay Reset removes Kometa-applied overlays from Plex libraries. Upstream
 describes it as destructive with no undo, so Duplex keeps it out of the primary
 stack, disables automatic restarts, and makes the checked-in example a dry run.
